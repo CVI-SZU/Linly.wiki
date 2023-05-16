@@ -74,7 +74,9 @@ spm.SentencePieceTrainer.train(input='corpus.txt',  model_prefix='open_llama',
 + cosine schedule, 0.1 weight decay
 
 训练进度：
-
+<center class="half">
+    <img src="https://github.com/CVI-SZU/Linly/blob/cdaed20798ae14132f5ca1b81d942e0dbdc1fb91/assets/loss-openllama.png" width="500"/>
+</center>
 
 
 
