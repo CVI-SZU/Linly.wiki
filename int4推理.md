@@ -15,7 +15,7 @@ python3 scripts/convert_tencentpretrain_to_llama.py --input_model_path chatflow_
 
 `git clone https://github.com/ggerganov/llama.cpp`
 
-将转换后的模型复制的 models/ 目录下并创建对应配置文件,[配置文件格式]()
+将转换后的模型复制的 models/ 目录下并创建对应配置文件，[配置文件格式](https://github.com/CVI-SZU/Linly/wiki/int4%E6%8E%A8%E7%90%86#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F)
 
 ```
 ├── models
