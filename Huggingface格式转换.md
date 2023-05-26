@@ -1,3 +1,9 @@
+## Huggingface 转 TencentPretrain
+
+[转换脚本](https://github.com/Tencent/TencentPretrain/blob/main/scripts/convert_llama_from_huggingface_to_tencentpretrain.py)
+
+
+## TencentPretrain 转 Huggingface
 ```
 python3 scripts/convert_llama_tencentpretrain_to_hf.py \
     --tp_model_dir /path/to/downloaded_tencentpretrain_model \
