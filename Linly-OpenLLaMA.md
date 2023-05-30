@@ -73,7 +73,7 @@ spm.SentencePieceTrainer.train(input='corpus.txt',  model_prefix='open_llama',
 我们首先训练 13B 模型，基本上采用 LLaMA 的训练参数，其中 Batch Size 通过梯度累积实现。
 
 + Sequence Length: 2048
-+ Batch Size: 1024
++ Batch Size: 4096
 + Learning Rate: 3e-4
 + cosine schedule, 0.1 weight decay
 
